@@ -44,7 +44,7 @@ export default {
           link: "https://felixguenthner.com/assets/cv_felix_guenthner.2a7e2cff.pdf",
           icon: "academicons:cv",
         },
-        // add xing, tiktok?
+        // add tiktok?
       ],
     };
   },
