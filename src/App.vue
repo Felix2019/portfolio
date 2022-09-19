@@ -9,10 +9,13 @@ import { analytics } from "./firebase_config";
 </script>
 
 <style>
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans&display=swap");
+@font-face {
+  font-family: "Readex Pro";
+  src: url("./assets/fonts/ReadexPro-Regular.ttf");
+}
 
 #app {
-  font-family: "DM Sans", sans-serif;
+  font-family: "Readex Pro", sans-serif;
   -webkit-tap-highlight-color: transparent;
   -webkit-scrollbar: 0;
 }
