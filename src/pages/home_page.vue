@@ -10,6 +10,8 @@
       </section>
 
       <section ref="projects">
+          <router-link to="/mockups">Go to Home</router-link>
+
         <Projects />
       </section>
 

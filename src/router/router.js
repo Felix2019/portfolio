@@ -7,6 +7,11 @@ const routes = [
     component: () => import("../pages/home_page.vue"),
   },
   {
+    path: "/mockups",
+    name: "Mockups",
+    component: () => import("../pages/mockup_page.vue"),
+  },
+  {
     path: "/privacy-policy",
     name: "Privacy Policy",
     component: () => import("../pages/privacy_policy_page.vue"),
