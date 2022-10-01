@@ -28,6 +28,7 @@ export default {
         autoplay: true,
         path: props.url,
       });
+
     return {
       canvas,
     };

@@ -10,10 +10,20 @@
       </section>
 
       <section ref="projects">
-          <router-link to="/mockups">Go to Home</router-link>
+        <router-link to="/mockups">Go to Home</router-link>
 
         <Projects />
       </section>
+
+
+
+      <section ref="design">
+        <!-- <router-link to="/mockups">Go to Home</router-link>
+        <Projects /> -->
+        <DesignSection />
+      </section>
+
+
 
       <div class="h-20"></div>
 
@@ -40,12 +50,15 @@ import Projects from "../components/projects.vue";
 import ContactForm from "../components/contact_form.vue";
 import Footer from "../components/layout/footer.vue";
 import TopTrack from "../components/top_track.vue";
+import DesignSection from "../components/design_section.vue";
 
+const design = ref();
 const projects = ref();
 const contact = ref();
 const stats = ref();
 
 // provide reactive values globally
+provide("design", design);
 provide("projects", projects);
 provide("stats", stats);
 provide("contact", contact);
