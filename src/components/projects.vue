@@ -62,7 +62,7 @@
 <script setup>
 const projects = [
   {
-    id: "1",
+    id: 1,
     title: "Ruth Günthner Schmuck",
     description: "An online shop that sells handmade jewelry.",
     url: "https://goldschmiede-ruthguenthner.com",
@@ -73,7 +73,7 @@ const projects = [
     ),
   },
   {
-    id: "2",
+    id: 2,
     title: "Interview",
     description:
       "Digital questionnaire and social media platform about questions.",
@@ -94,7 +94,7 @@ const projects = [
     ),
   },
   {
-    id: "3",
+    id: 3,
     title: "One for all",
     description:
       "Web App which displays all available rental vehicles provider close to you.",
@@ -106,7 +106,7 @@ const projects = [
     ),
   },
   {
-    id: "4",
+    id: 4,
     title: "Shop Dashboard",
     description:
       "Dashboard for an e-commerce jewelry shop for creating, updating and deleting products and for an overview about all products, customers and orders.",

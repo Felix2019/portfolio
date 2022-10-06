@@ -6,12 +6,17 @@
 <script setup>
 import { Icon } from "@iconify/vue";
 
+const props = defineProps({
+  title: String,
+  url: String,
+});
+
 const share = () => {
   if (navigator.share)
     navigator
       .share({
-        title: "Felix Günthner - Full Stack Developer.",
-        url: "https://felixguenthner.com",
+        title: props.title,
+        url: props.url,
       })
       .catch((e) => console.log(e));
 };

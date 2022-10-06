@@ -1,13 +1,23 @@
 <template>
-  <div class="w-32 h-32" ref="canvas"></div>
+  <div :class="[`w-${props.width} h-${props.height}`]" ref="canvas"></div>
 </template>
 
 <script>
+// :class="{ [`w-${percent}/12`]: show }"
+
 import { ref, onMounted } from "vue";
 import lottie from "lottie-web";
 export default {
   props: {
     url: {
+      type: String,
+      required: true,
+    },
+    width: {
+      type: String,
+      required: true,
+    },
+    height: {
       type: String,
       required: true,
     },
@@ -31,6 +41,7 @@ export default {
 
     return {
       canvas,
+      props,
     };
   },
 };

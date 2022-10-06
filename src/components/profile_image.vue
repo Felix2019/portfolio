@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div class="animate__animated animate__zoomIn">
     <div
       v-if="!isLoaded"
       class="w-32 h-32 rounded-full bg-gray-200 animate-pulse"
@@ -8,7 +8,7 @@
     <!-- <div
       class="w-10 h-10 border-2 border-green-800 animate-spin rounded-full border-dotted"
     ></div> -->
-    <div id="profileImage" class="shadow">
+    <div id="profileImage" class="shadow ">
       <img
         src="../assets/images/profile_image.jpeg"
         alt="Felix Günthner"

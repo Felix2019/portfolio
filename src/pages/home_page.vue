@@ -1,37 +1,33 @@
 <template>
   <div>
     <AppBar />
+    <MobileMenu />
 
-    <div class="bg-gradient-to-b from-slate-100 to-slate-300 px-8">
-      <section class="h-screen flex flex-col items-center justify-evenly">
+    <div
+      class="bg-gradient-to-b from-slate-100 to-slate-300"
+      :class="{
+        [`opacity-20 blur-sm transition ease-in-out`]: store.showMenu,
+      }"
+    >
+      <section class="h-screen flex flex-col items-center justify-evenly px-8">
         <ProfileImage />
         <ProfileInfo />
         <LinkTree />
       </section>
 
-      <section ref="projects">
-        <router-link to="/mockups">Go to Home</router-link>
-
+      <section ref="projects" class="px-8">
         <Projects />
       </section>
 
-
-
       <section ref="design">
-        <!-- <router-link to="/mockups">Go to Home</router-link>
-        <Projects /> -->
         <DesignSection />
       </section>
 
-
-
-      <div class="h-20"></div>
-
-      <section ref="stats">
+      <section ref="stats" class="px-8">
         <TopTrack />
       </section>
 
-      <section ref="contact" class="h-screen">
+      <section ref="contact" class="h-screen px-8">
         <ContactForm />
       </section>
     </div>
@@ -46,11 +42,15 @@ import ProfileImage from "../components/profile_image.vue";
 import ProfileInfo from "../components/profile_info.vue";
 import LinkTree from "../components/link_tree.vue";
 import AppBar from "../components/layout/app_bar.vue";
+import MobileMenu from "../components/layout/mobile_menu.vue";
 import Projects from "../components/projects.vue";
 import ContactForm from "../components/contact_form.vue";
 import Footer from "../components/layout/footer.vue";
 import TopTrack from "../components/top_track.vue";
 import DesignSection from "../components/design_section.vue";
+import { useMainStore } from "../stores/main";
+
+const store = useMainStore();
 
 const design = ref();
 const projects = ref();

@@ -12,7 +12,11 @@
           Let's create progress together.
         </h2>
       </span>
-      <Lottie url="https://assets8.lottiefiles.com/packages/lf20_x62chJ.json" />
+      <Lottie
+        height="32"
+        width="32"
+        url="https://assets8.lottiefiles.com/packages/lf20_x62chJ.json"
+      />
     </div>
 
     <!-- contact button -->
