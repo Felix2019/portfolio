@@ -4,9 +4,9 @@
     <MobileMenu />
 
     <div
-      class="bg-gradient-to-b from-slate-100 to-slate-300"
+      class="bg-linear-to-b from-slate-100 to-slate-300"
       :class="{
-        [`opacity-20 blur-sm transition ease-in-out`]: store.showMenu,
+        [`opacity-20 blur-xs transition ease-in-out`]: store.showMenu,
       }"
     >
       <section class="h-screen flex flex-col items-center justify-evenly px-8">

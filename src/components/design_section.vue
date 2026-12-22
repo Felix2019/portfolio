@@ -40,7 +40,7 @@
             :src="item.thumbnail"
             alt="design-thumbnail"
             :class="[
-              `${item.style} rounded-xl object-cover shadow transition `,
+              `${item.style} rounded-xl object-cover shadow-sm transition `,
             ]"
           />
         </router-link>

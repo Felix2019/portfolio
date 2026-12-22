@@ -5,7 +5,7 @@
   >
     <nav
       v-if="store.showMenu"
-      class="w-full fixed flex items-center justify-center top-14 px-8 py-3 z-20 bg-slate-100 shadow md:hidden"
+      class="w-full fixed flex items-center justify-center top-14 px-8 py-3 z-20 bg-slate-100 shadow-sm md:hidden"
     >
       <ul class="flex flex-col items-center">
         <li v-for="section in sections" :key="section.id">

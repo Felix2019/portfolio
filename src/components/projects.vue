@@ -17,7 +17,7 @@
         <div
           v-for="(project, index) in projects"
           :key="index"
-          class="flex flex-col items-start col-span-12 overflow-hidden shadow rounded-xl hover:scale-105 transition duration-300 ease-out md:col-span-6 lg:col-span-4"
+          class="flex flex-col items-start col-span-12 overflow-hidden shadow-sm rounded-xl hover:scale-105 transition duration-300 ease-out md:col-span-6 lg:col-span-4"
         >
           <a
             :href="project.url"
@@ -27,7 +27,7 @@
           >
             <!-- project image -->
             <img
-              class="block w-full object-cover shadow max-h-56"
+              class="block w-full object-cover shadow-sm max-h-56"
               :src="project.thumbnail"
             />
             <!-- project description -->

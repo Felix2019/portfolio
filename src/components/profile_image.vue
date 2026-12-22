@@ -5,7 +5,7 @@
       class="w-32 h-32 rounded-full bg-gray-200 animate-pulse"
     />
 
-    <div id="profileImage" class="shadow ">
+    <div id="profileImage" class="shadow-sm ">
       <img
         src="../assets/images/profile_image.jpeg"
         alt="Felix Günthner"

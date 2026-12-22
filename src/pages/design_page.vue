@@ -2,7 +2,7 @@
   <div class="h-screen flex flex-col">
     <!-- app bar -->
     <header
-      class="w-full h-14 flex flex-row items-center justify-between px-5 shadow bg-slate-100"
+      class="w-full h-14 flex flex-row items-center justify-between px-5 shadow-sm bg-slate-100"
     >
       <div class="flex items-center space-x-4">
         <router-link to="/">
@@ -27,7 +27,7 @@
           :key="index"
           :src="item"
           alt="design-thumbnail"
-          class="w-60 h-auto object-cover rounded-xl shadow md:w-64"
+          class="w-60 h-auto object-cover rounded-xl shadow-sm md:w-64"
         />
       </div>
     </div>

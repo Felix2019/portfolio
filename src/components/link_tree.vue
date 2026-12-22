@@ -1,6 +1,6 @@
 <template>
   <div
-    class="w-full whitespace-nowrap flex bg-white px-6 py-4 space-x-10 shadow rounded-xl overflow-x-scroll md:justify-center lg:bg-transparent lg:shadow-none lg:space-x-14"
+    class="w-full whitespace-nowrap flex bg-white px-6 py-4 space-x-10 shadow-sm rounded-xl overflow-x-scroll md:justify-center lg:bg-transparent lg:shadow-none lg:space-x-14"
   >
     <button
       @click="openLink(item.link)"
@@ -8,7 +8,7 @@
       aria-label="link-button"
       v-for="item in links"
       :key="item.link"
-      class="p-3 bg-slate-100 rounded-full shadow-sm md:hover:bg-slate-300"
+      class="p-3 bg-slate-100 rounded-full shadow-xs md:hover:bg-slate-300"
     >
       <Icon :icon="item.icon" width="26" height="26" />
     </button>

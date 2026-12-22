@@ -35,7 +35,7 @@
             alt="spotify-icon"
           />
 
-          <span class="space-y-1 break-words">
+          <span class="space-y-1 wrap-break-word">
             <h1 class="text-white font-bold text-lg">
               {{ song.title }}
             </h1>

@@ -1,5 +1,5 @@
 <template>
-  <header class="sticky w-full top-0 h-14 z-20 flex flex-row items-center justify-between px-5 shadow bg-slate-100">
+  <header class="sticky w-full top-0 h-14 z-20 flex flex-row items-center justify-between px-5 shadow-sm bg-slate-100">
     <div class="flex flex-row items-center space-x-1">
       <h2 class="text-lg font-bold">Hey</h2>
       <span>&#128075</span>
