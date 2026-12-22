@@ -7,7 +7,7 @@
       name="link-button"
       aria-label="link-button"
       v-for="item in links"
-      :key="item.key"
+      :key="item.link"
       class="p-3 bg-slate-100 rounded-full shadow-sm md:hover:bg-slate-300"
     >
       <Icon :icon="item.icon" width="26" height="26" />
@@ -39,10 +39,6 @@ export default {
         {
           link: "https://www.linkedin.com/in/felix-günthner-706b4b208/",
           icon: "mdi-linkedin",
-        },
-        {
-          link: "/cv_felix_guenthner.pdf",
-          icon: "academicons:cv",
         },
       ],
     };
