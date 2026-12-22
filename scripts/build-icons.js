@@ -5,7 +5,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { getIcons } from "@iconify/utils";
 
 const ICONS = {
-  mdi: ["github", "instagram", "linkedin", "arrow-left", "close", "share-variant-outline"],
+  mdi: ["github", "instagram", "linkedin", "close", "share-variant-outline"],
   "ant-design": ["youtube-filled"],
   "akar-icons": ["link-chain"],
   "heroicons-solid": ["menu-alt-3"],

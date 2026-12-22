@@ -19,11 +19,7 @@
         <Projects />
       </section>
 
-      <section id="design" class="scroll-mt-14">
-        <DesignSection />
-      </section>
-
-      <section id="stats" class="px-8 scroll-mt-14">
+      <section id="stats" class="px-8 pt-28 scroll-mt-14">
         <TopTrack />
       </section>
 
@@ -46,7 +42,6 @@ import Projects from "../components/projects.vue";
 import ContactForm from "../components/contact_form.vue";
 import Footer from "../components/layout/footer.vue";
 import TopTrack from "../components/top_track.vue";
-import DesignSection from "../components/design_section.vue";
 import { useMainStore } from "../stores/main";
 
 const store = useMainStore();

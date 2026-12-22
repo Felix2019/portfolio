@@ -699,18 +699,6 @@
             >https://www.spotify.com/de/legal/privacy-policy/</a
           >.
         </li>
-        <li>
-          <strong>Cloud Storage for Firebase: </strong>Speicherung und
-          Auslieferung der Bilder im Bereich "UI/UX";
-          <strong>Dienstanbieter:</strong> Google Ireland Limited, Gordon
-          House, Barrow Street, Dublin 4, Irland, Mutterunternehmen: Google
-          LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA;
-          <strong>Datenschutzerklärung:</strong>
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
-            >https://policies.google.com/privacy</a
-          >; <strong>Grundlage Drittlandübermittlung:</strong> EU-US Data
-          Privacy Framework (DPF).
-        </li>
       </ul>
       <h2 id="m15">Änderung und Aktualisierung der Datenschutzerklärung</h2>
       <p>

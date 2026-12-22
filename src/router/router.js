@@ -7,11 +7,6 @@ const routes = [
     component: () => import("../pages/home_page.vue"),
   },
   {
-    path: "/design/:project",
-    name: "Design",
-    component: () => import("../pages/design_page.vue"),
-  },
-  {
     path: "/privacy-policy",
     name: "Privacy Policy",
     component: () => import("../pages/privacy_policy_page.vue"),
@@ -21,6 +16,8 @@ const routes = [
     name: "Imprint",
     component: () => import("../pages/imprint_page.vue"),
   },
+  // unknown paths (e.g. old /design/... links) go back to the home page
+  { path: "/:pathMatch(.*)*", redirect: "/" },
 ];
 
 const router = createRouter({
