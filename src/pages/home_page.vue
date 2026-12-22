@@ -9,7 +9,7 @@
         [`opacity-20 blur-xs transition ease-in-out`]: store.showMenu,
       }"
     >
-      <section class="h-screen flex flex-col items-center justify-evenly px-8">
+      <section class="min-h-screen flex flex-col items-center justify-evenly gap-8 px-8 py-10">
         <ProfileImage />
         <ProfileInfo />
         <LinkTree />
