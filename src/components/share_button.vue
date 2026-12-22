@@ -1,5 +1,5 @@
 <template>
-  <button @click="share" name="share-button" aria-label="share-button">
+  <button @click="share" aria-label="Share this page" title="Share this page">
     <Icon icon="mdi:share-variant-outline" width="26" height="26" />
   </button>
 </template>

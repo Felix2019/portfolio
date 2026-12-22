@@ -13,7 +13,15 @@
         <router-link to="/privacy-policy">
           <span class="">Privacy Policy</span>
         </router-link>
+
+        <button @click="openCookieSettings">
+          <span class="">Cookie settings</span>
+        </button>
       </span>
     </div>
   </section>
 </template>
+
+<script setup>
+import { openCookieSettings } from "../../services/consent";
+</script>

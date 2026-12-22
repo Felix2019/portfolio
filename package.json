@@ -4,7 +4,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "icons": "node scripts/build-icons.js"
   },
   "dependencies": {
     "animate.css": "^4.1.1",
@@ -15,6 +16,11 @@
     "vue-router": "^5.7.6"
   },
   "devDependencies": {
+    "@iconify-json/akar-icons": "^1.2.7",
+    "@iconify-json/ant-design": "^1.2.9",
+    "@iconify-json/heroicons-solid": "^1.2.1",
+    "@iconify-json/mdi": "^1.2.3",
+    "@iconify/utils": "^3.1.8",
     "@iconify/vue": "^5.0.6",
     "@tailwindcss/vite": "^4.3.5",
     "@vitejs/plugin-vue": "^6.1.2",

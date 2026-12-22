@@ -1,11 +1,16 @@
 <template>
   <div class="bg-slate-100">
     <router-view></router-view>
+    <CookieBanner />
   </div>
 </template>
 
 <script setup>
-import "./firebase_config";
+import CookieBanner from "./components/cookie_banner.vue";
+import { initConsent } from "./services/consent";
+
+// loads Google Analytics only if the visitor accepted it earlier
+initConsent();
 </script>
 
 <style>

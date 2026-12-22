@@ -24,7 +24,7 @@
         zusammenfassend bezeichnet als "Onlineangebot“).
       </p>
       <p>Die verwendeten Begriffe sind nicht geschlechtsspezifisch.</p>
-      <p>Stand: 3. Mai 2022</p>
+      <p>Stand: 22. Dezember 2026</p>
       <h2>Inhaltsübersicht</h2>
       <ul class="index">
         <li><a class="index-link" href="#m14">Einleitung</a></li>
@@ -42,6 +42,11 @@
         </li>
         <li><a class="index-link" href="#m27">Sicherheitsmaßnahmen</a></li>
         <li><a class="index-link" href="#m12">Löschung von Daten</a></li>
+        <li>
+          <a class="index-link" href="#m225"
+            >Bereitstellung des Onlineangebotes und Webhosting</a
+          >
+        </li>
         <li><a class="index-link" href="#m134">Einsatz von Cookies</a></li>
         <li>
           <a class="index-link" href="#m104">Blogs und Publikationsmedien</a>
@@ -52,6 +57,11 @@
         <li>
           <a class="index-link" href="#m263"
             >Webanalyse, Monitoring und Optimierung</a
+          >
+        </li>
+        <li>
+          <a class="index-link" href="#m328"
+            >Einbindung von Diensten und Inhalten Dritter</a
           >
         </li>
         <li>
@@ -225,6 +235,75 @@
         Aufbewahrung und Löschung von Daten beinhalten, die für die jeweiligen
         Verarbeitungen vorrangig gelten.
       </p>
+      <h2 id="m225">Bereitstellung des Onlineangebotes und Webhosting</h2>
+      <p>
+        Um unser Onlineangebot sicher und effizient bereitstellen zu können,
+        nehmen wir die Leistungen von Webhosting-Anbietern in Anspruch, von
+        deren Servern das Onlineangebot abgerufen wird. Dabei wird die
+        IP-Adresse des Nutzers verarbeitet, da sie zur Auslieferung der Inhalte
+        an den Browser erforderlich ist. Zudem werden Zugriffsdaten in
+        Server-Logfiles erfasst (z.B. aufgerufene Adresse, Datum und Uhrzeit,
+        übertragene Datenmenge, Browsertyp und -version, Betriebssystem,
+        Referrer-URL und IP-Adresse). Die Logfiles dienen der Sicherheit und
+        Stabilität des Betriebs und werden von den Anbietern nach deren
+        Vorgaben gelöscht.
+      </p>
+      <ul class="m-elements">
+        <li>
+          <strong>Verarbeitete Datenarten:</strong> Nutzungsdaten (z.B.
+          besuchte Webseiten, Zugriffszeiten); Meta-/Kommunikationsdaten (z.B.
+          Geräte-Informationen, IP-Adressen).
+        </li>
+        <li>
+          <strong>Betroffene Personen:</strong> Nutzer (z.B.
+          Webseitenbesucher).
+        </li>
+        <li>
+          <strong>Zwecke der Verarbeitung:</strong> Bereitstellung des
+          Onlineangebotes, Sicherheit und Stabilität des Betriebs.
+        </li>
+        <li>
+          <strong>Rechtsgrundlagen:</strong> Berechtigte Interessen (Art. 6
+          Abs. 1 S. 1 lit. f. DSGVO).
+        </li>
+      </ul>
+      <p>
+        <strong
+          >Weitere Hinweise zu Verarbeitungsprozessen, Verfahren und
+          Diensten:</strong
+        >
+      </p>
+      <ul class="m-elements">
+        <li>
+          <strong>Firebase Hosting: </strong>Hosting der Webseite;
+          <strong>Dienstanbieter:</strong> Google Ireland Limited, Gordon
+          House, Barrow Street, Dublin 4, Irland, Mutterunternehmen: Google
+          LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA;
+          <strong>Website:</strong>
+          <a href="https://firebase.google.com/" target="_blank" rel="noopener noreferrer"
+            >https://firebase.google.com/</a
+          >; <strong>Datenschutzerklärung:</strong>
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
+            >https://policies.google.com/privacy</a
+          >; <strong>Grundlage Drittlandübermittlung:</strong> EU-US Data
+          Privacy Framework (DPF).
+        </li>
+        <li>
+          <strong>Vercel: </strong>Hosting unseres Servers, über den die
+          Spotify-Daten für den Bereich "Top Tracks" abgerufen werden. Dabei
+          wird beim Laden der Seite eine Anfrage von Ihrem Browser an diesen
+          Server gesendet und Ihre IP-Adresse an Vercel übermittelt;
+          <strong>Dienstanbieter:</strong> Vercel Inc., USA;
+          <strong>Website:</strong>
+          <a href="https://vercel.com/" target="_blank" rel="noopener noreferrer"
+            >https://vercel.com/</a
+          >; <strong>Datenschutzerklärung:</strong>
+          <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer"
+            >https://vercel.com/legal/privacy-policy</a
+          >; <strong>Grundlage Drittlandübermittlung:</strong> EU-US Data
+          Privacy Framework (DPF).
+        </li>
+      </ul>
       <h2 id="m134">Einsatz von Cookies</h2>
       <p>
         Cookies sind kleine Textdateien, bzw. sonstige Speichervermerke, die
@@ -309,24 +388,25 @@
         <li>
           <strong
             >Verarbeitung von Cookie-Daten auf Grundlage einer Einwilligung: </strong
-          >Wir setzen ein Verfahren zum Cookie-Einwilligungs-Management ein, in
-          dessen Rahmen die Einwilligungen der Nutzer in den Einsatz von
-          Cookies, bzw. der im Rahmen des
-          Cookie-Einwilligungs-Management-Verfahrens genannten Verarbeitungen
-          und Anbieter eingeholt sowie von den Nutzern verwaltet und widerrufen
-          werden können. Hierbei wird die Einwilligungserklärung gespeichert, um
-          deren Abfrage nicht erneut wiederholen zu müssen und die Einwilligung
-          entsprechend der gesetzlichen Verpflichtung nachweisen zu können. Die
-          Speicherung kann serverseitig und/oder in einem Cookie (sogenanntes
-          Opt-In-Cookie, bzw. mithilfe vergleichbarer Technologien) erfolgen, um
-          die Einwilligung einem Nutzer, bzw. dessen Gerät zuordnen zu können.
-          Vorbehaltlich individueller Angaben zu den Anbietern von
-          Cookie-Management-Diensten, gelten die folgenden Hinweise: Die Dauer
-          der Speicherung der Einwilligung kann bis zu zwei Jahren betragen.
-          Hierbei wird ein pseudonymer Nutzer-Identifikator gebildet und mit dem
-          Zeitpunkt der Einwilligung, Angaben zur Reichweite der Einwilligung
-          (z. B. welche Kategorien von Cookies und/oder Diensteanbieter) sowie
-          dem Browser, System und verwendeten Endgerät gespeichert.
+          >Beim ersten Besuch fragen wir über einen Cookie-Banner, ob Sie in
+          den Einsatz von Google Analytics einwilligen. Google Analytics wird
+          erst geladen, nachdem Sie auf "Accept" geklickt haben; ohne
+          Einwilligung werden keine Analyse-Cookies gesetzt und keine Daten an
+          Google übermittelt. Ihre Entscheidung (Einwilligung ja/nein und
+          Zeitpunkt) speichern wir ausschließlich lokal in Ihrem Browser
+          (Local Storage), damit der Banner nicht bei jedem Besuch erneut
+          erscheint. Diese Speicherung ist für die Verwaltung Ihrer
+          Einwilligung unbedingt erforderlich und bleibt bestehen, bis Sie sie
+          ändern oder die Websitedaten in Ihrem Browser löschen. Sie können
+          Ihre Entscheidung jederzeit mit Wirkung für die Zukunft ändern oder
+          Ihre Einwilligung widerrufen, über den Link "Cookie settings" am Ende
+          der Startseite oder hier:
+          <button
+            class="underline"
+            @click="openCookieSettings"
+          >
+            Cookie-Einstellungen öffnen</button
+          >.
         </li>
       </ul>
       <h2 id="m104">Blogs und Publikationsmedien</h2>
@@ -465,9 +545,9 @@
         auch Standortdaten verarbeitet werden.
       </p>
       <p>
-        Es werden ebenfalls die IP-Adressen der Nutzer gespeichert. Jedoch
-        nutzen wir ein IP-Masking-Verfahren (d.h., Pseudonymisierung durch
-        Kürzung der IP-Adresse) zum Schutz der Nutzer. Generell werden die im
+        Google Analytics speichert keine IP-Adressen; für Zugriffe aus der EU
+        werden sie nach Angaben von Google nur zur Ableitung des ungefähren
+        Standorts (Land, Region) genutzt und anschließend verworfen. Generell werden die im
         Rahmen von Webanalyse, A/B-Testings und Optimierung keine Klardaten der
         Nutzer (wie z.B. E-Mail-Adressen oder Namen) gespeichert, sondern
         Pseudonyme. D.h., wir als auch die Anbieter der eingesetzten Software
@@ -475,14 +555,13 @@
         Zwecke der jeweiligen Verfahren in deren Profilen gespeicherten Angaben.
       </p>
       <p>
-        <strong>Hinweise zu Rechtsgrundlagen:</strong> Sofern wir die Nutzer um
-        deren Einwilligung in den Einsatz der Drittanbieter bitten, ist die
-        Rechtsgrundlage der Verarbeitung von Daten die Einwilligung. Ansonsten
-        werden die Daten der Nutzer auf Grundlage unserer berechtigten
-        Interessen (d.h. Interesse an effizienten, wirtschaftlichen und
-        empfängerfreundlichen Leistungen) verarbeitet. In diesem Zusammenhang
-        möchten wir Sie auch auf die Informationen zur Verwendung von Cookies in
-        dieser Datenschutzerklärung hinweisen.
+        <strong>Hinweise zu Rechtsgrundlagen:</strong> Die Webanalyse erfolgt
+        ausschließlich auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 S. 1
+        lit. a. DSGVO, § 25 Abs. 1 TDDDG), die Sie über den Cookie-Banner
+        erteilen und jederzeit widerrufen können. Ohne Einwilligung findet
+        keine Webanalyse statt. In diesem Zusammenhang möchten wir Sie auch auf
+        die Informationen zur Verwendung von Cookies in dieser
+        Datenschutzerklärung hinweisen.
       </p>
       <ul class="m-elements">
         <li>
@@ -500,13 +579,12 @@
           nutzerbezogenen Informationen (Erstellen von Nutzerprofilen).
         </li>
         <li>
-          <strong>Sicherheitsmaßnahmen:</strong> IP-Masking (Pseudonymisierung
-          der IP-Adresse).
+          <strong>Sicherheitsmaßnahmen:</strong> Keine Speicherung von
+          IP-Adressen durch Google Analytics.
         </li>
         <li>
           <strong>Rechtsgrundlagen:</strong> Einwilligung (Art. 6 Abs. 1 S. 1
-          lit. a. DSGVO); Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f.
-          DSGVO).
+          lit. a. DSGVO).
         </li>
       </ul>
       <p>
@@ -518,7 +596,12 @@
       <ul class="m-elements">
         <li>
           <strong>Google Analytics: </strong>Webanalyse, Reichweitenmessung
-          sowie Messung von Nutzerströmen;
+          sowie Messung von Nutzerströmen. Google Analytics ist über Google
+          Firebase eingebunden und wird nur nach Ihrer Einwilligung geladen.
+          Dabei werden Cookies (z.B. "_ga") mit einer Speicherdauer von bis zu
+          zwei Jahren gesetzt und Nutzungsdaten an Google übermittelt, auch an
+          Server in den USA; Grundlage der Drittlandübermittlung ist das EU-US
+          Data Privacy Framework (DPF), ergänzend Standardvertragsklauseln;
           <strong>Dienstanbieter:</strong> Google Ireland Limited, Gordon House,
           Barrow Street, Dublin 4, Irland, Mutterunternehmen: Google LLC, 1600
           Amphitheatre Parkway, Mountain View, CA 94043, USA;
@@ -559,6 +642,74 @@
             >https://privacy.google.com/businesses/adsservices</a
           >
           (Arten der Verarbeitung sowie der verarbeiteten Daten).
+        </li>
+      </ul>
+      <h2 id="m328">Einbindung von Diensten und Inhalten Dritter</h2>
+      <p>
+        Wir binden in unser Onlineangebot Inhalte von Drittanbietern ein, z.B.
+        Bilder. Damit Ihr Browser diese Inhalte anzeigen kann, ruft er sie
+        direkt von den Servern der jeweiligen Anbieter ab und übermittelt dabei
+        technisch notwendig Ihre IP-Adresse und Browserinformationen. Wir haben
+        keinen Einfluss darauf, ob die Anbieter diese Daten speichern. Schrift
+        (Readex Pro), Icons und Animationen liefern wir dagegen selbst aus,
+        hierfür werden keine Daten an Dritte übermittelt.
+      </p>
+      <ul class="m-elements">
+        <li>
+          <strong>Verarbeitete Datenarten:</strong> Nutzungsdaten (z.B.
+          besuchte Webseiten, Zugriffszeiten); Meta-/Kommunikationsdaten (z.B.
+          Geräte-Informationen, IP-Adressen).
+        </li>
+        <li>
+          <strong>Betroffene Personen:</strong> Nutzer (z.B.
+          Webseitenbesucher).
+        </li>
+        <li>
+          <strong>Zwecke der Verarbeitung:</strong> Bereitstellung des
+          Onlineangebotes und Darstellung seiner Inhalte.
+        </li>
+        <li>
+          <strong>Rechtsgrundlagen:</strong> Berechtigte Interessen (Art. 6
+          Abs. 1 S. 1 lit. f. DSGVO) an einer ansprechenden Darstellung unseres
+          Onlineangebotes.
+        </li>
+      </ul>
+      <p>
+        <strong
+          >Weitere Hinweise zu Verarbeitungsprozessen, Verfahren und
+          Diensten:</strong
+        >
+      </p>
+      <ul class="m-elements">
+        <li>
+          <strong>Spotify: </strong>Im Bereich "Top Tracks" zeigen wir unsere
+          meistgehörten Titel an. Die Titeldaten ruft unser eigener Server bei
+          Spotify ab; die Albumcover lädt Ihr Browser direkt von Servern von
+          Spotify. Erst wenn Sie einen Titel öffnen, verlassen Sie unsere
+          Webseite;
+          <strong>Dienstanbieter:</strong> Spotify AB, Regeringsgatan 19, 111
+          53 Stockholm, Schweden; <strong>Website:</strong>
+          <a href="https://www.spotify.com/" target="_blank" rel="noopener noreferrer"
+            >https://www.spotify.com/</a
+          >; <strong>Datenschutzerklärung:</strong>
+          <a
+            href="https://www.spotify.com/de/legal/privacy-policy/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >https://www.spotify.com/de/legal/privacy-policy/</a
+          >.
+        </li>
+        <li>
+          <strong>Cloud Storage for Firebase: </strong>Speicherung und
+          Auslieferung der Bilder im Bereich "UI/UX";
+          <strong>Dienstanbieter:</strong> Google Ireland Limited, Gordon
+          House, Barrow Street, Dublin 4, Irland, Mutterunternehmen: Google
+          LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA;
+          <strong>Datenschutzerklärung:</strong>
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
+            >https://policies.google.com/privacy</a
+          >; <strong>Grundlage Drittlandübermittlung:</strong> EU-US Data
+          Privacy Framework (DPF).
         </li>
       </ul>
       <h2 id="m15">Änderung und Aktualisierung der Datenschutzerklärung</h2>
@@ -708,19 +859,20 @@
           Löschen.
         </li>
       </ul>
-      <p class="seal">
+      <p class="text-sm text-gray-500">
+        Grundlage dieser Datenschutzerklärung:
         <a
           href="https://datenschutz-generator.de/"
-          title="Rechtstext von Dr. Schwenke - für weitere Informationen bitte anklicken."
           target="_blank"
           rel="noopener noreferrer nofollow"
-          ><img
-            src="https://datenschutz-generator.de/wp-content/plugins/ts-dsg/images/dsg-seal/dsg-seal-pp-de.png"
-            alt="Rechtstext von Dr. Schwenke - für weitere Informationen bitte anklicken."
-            width="250"
-            height="250"
-        /></a>
+          class="underline"
+          >Datenschutz-Generator.de von Dr. Thomas Schwenke</a
+        >
       </p>
     </div>
   </div>
 </template>
+
+<script setup>
+import { openCookieSettings } from "../services/consent";
+</script>

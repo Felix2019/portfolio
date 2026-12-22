@@ -7,9 +7,9 @@
 
     <!-- mobile app bar -->
     <div class="flex flex-row space-x-6 md:hidden">
-      <ShareButton title="Felix Günthner - Full Stack Developer." url="https://felixguenthner.com" />
+      <ShareButton title="Felix Günthner | Full Stack Engineer" url="https://felixguenthner.com" />
 
-      <button @click="store.toggleMenu()" aria-label="menu-button">
+      <button @click="store.toggleMenu()" :aria-label="store.showMenu ? 'Close menu' : 'Open menu'" :aria-expanded="store.showMenu">
         <Icon v-if="!store.showMenu" icon="heroicons-solid:menu-alt-3" width="26" height="26" />
         <Icon v-else icon="mdi:close" width="26" height="26" />
       </button>

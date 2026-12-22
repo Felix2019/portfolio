@@ -29,6 +29,7 @@
             <img
               class="block w-full object-cover shadow-sm max-h-56"
               :src="project.thumbnail"
+              alt=""
             />
             <!-- project description -->
             <div

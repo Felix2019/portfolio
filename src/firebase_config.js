@@ -1,5 +1,4 @@
 import { initializeApp } from "firebase/app";
-import { getAnalytics } from "firebase/analytics";
 
 const firebaseConfig = {
   apiKey: "AIzaSyAdZXGt2IfukJx4Xv5EemhQoBuhJcJ7-m8",
@@ -12,6 +11,7 @@ const firebaseConfig = {
 };
 
 const app = initializeApp(firebaseConfig);
-const analytics = getAnalytics(app);
 
-export { app, analytics };
+// Analytics is not initialized here: it is only loaded after cookie consent,
+// see services/consent.js
+export { app };

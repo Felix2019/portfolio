@@ -5,7 +5,7 @@
       class="w-full h-14 flex flex-row items-center justify-between px-5 shadow-sm bg-slate-100"
     >
       <div class="flex items-center space-x-4">
-        <router-link to="/">
+        <router-link to="/" aria-label="Back to home" title="Back to home">
           <Icon icon="mdi:arrow-left" width="26" height="26" />
         </router-link>
 
@@ -26,7 +26,7 @@
           v-for="(item, index) in images"
           :key="index"
           :src="item"
-          alt="design-thumbnail"
+          :alt="`${selectedProject} design ${index + 1}`"
           class="w-60 h-auto object-cover rounded-xl shadow-sm md:w-64"
         />
       </div>

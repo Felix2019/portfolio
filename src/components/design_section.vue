@@ -14,7 +14,7 @@
       </span>
       <Lottie
         class="w-32 h-32"
-        url="https://assets8.lottiefiles.com/packages/lf20_e7lc9gxj.json"
+        url="/lottie/design.json"
       />
     </div>
 
@@ -38,7 +38,7 @@
         >
           <img
             :src="item.thumbnail"
-            alt="design-thumbnail"
+            :alt="`${item.title} design preview`"
             :class="[
               `${item.style} rounded-xl object-cover shadow-sm transition `,
             ]"
