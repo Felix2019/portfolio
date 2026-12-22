@@ -16,7 +16,7 @@
     </div>
 
     <Loader v-if="isLoading" />
-    <div v-else-if="error" class="p-6 bg-red-400">{{ error }}</div>
+    <p v-else-if="error" class="font-medium text-gray-500">{{ error }}</p>
 
     <!-- track container -->
     <div
@@ -75,14 +75,14 @@ export default {
     const spotifyController = new SpotifyController();
 
     onMounted(async () => {
-      topTracks.value = await spotifyController
-        .getTopTracks()
-        .catch((e) => {
-          error.value = e;
-        })
-        .finally(() => {
-          isLoading.value = false;
-        });
+      try {
+        topTracks.value = await spotifyController.getTopTracks();
+      } catch (e) {
+        console.error("Loading top tracks failed:", e);
+        error.value = "My top tracks can't be loaded right now.";
+      } finally {
+        isLoading.value = false;
+      }
     });
 
     const openInNewTab = (url) => {
