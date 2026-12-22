@@ -19,6 +19,10 @@
         <Projects />
       </section>
 
+      <section id="experience" class="px-8 pt-28 scroll-mt-14">
+        <Experience />
+      </section>
+
       <section id="stats" class="px-8 pt-28 scroll-mt-14">
         <TopTrack />
       </section>
@@ -39,6 +43,7 @@ import LinkTree from "../components/link_tree.vue";
 import AppBar from "../components/layout/app_bar.vue";
 import MobileMenu from "../components/layout/mobile_menu.vue";
 import Projects from "../components/projects.vue";
+import Experience from "../components/experience.vue";
 import ContactForm from "../components/contact_form.vue";
 import Footer from "../components/layout/footer.vue";
 import TopTrack from "../components/top_track.vue";
