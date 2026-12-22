@@ -5,7 +5,7 @@
     </div>
 
     <p class="text-lg text-center">
-      Full Stack Engineer // video producer
+      Full Stack Engineer
     </p>
   </div>
 </template>
