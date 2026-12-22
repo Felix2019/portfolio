@@ -1,6 +1,6 @@
 // can be overridden with VITE_SERVER_URL (e.g. http://localhost:4000 for a local server)
 const serverUrl =
-  import.meta.env.VITE_SERVER_URL || "https://portfolio-server-t987.onrender.com";
+  import.meta.env.VITE_SERVER_URL || "https://portfolio-server-livid-three.vercel.app";
 
 const fetcher = async (endpoint) => {
   const response = await fetch(serverUrl + endpoint, {
