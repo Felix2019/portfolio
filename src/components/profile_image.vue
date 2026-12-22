@@ -5,9 +5,6 @@
       class="w-32 h-32 rounded-full bg-gray-200 animate-pulse"
     />
 
-    <!-- <div
-      class="w-10 h-10 border-2 border-green-800 animate-spin rounded-full border-dotted"
-    ></div> -->
     <div id="profileImage" class="shadow ">
       <img
         src="../assets/images/profile_image.jpeg"
@@ -18,33 +15,6 @@
       />
     </div>
   </div>
-
-  <!-- <div class="bg-green-400 w-full flex items-center justify-center">
-    <ul>
-      <li>
-        <div class="bg-red-500 h-10 w-10">icon</div>
-      </li>
-
-      <li>
-        <div class="bg-red-500 h-10 w-10">icon</div>
-      </li>
-    </ul>
-
-    <div>
-      <div
-        v-if="!isLoaded"
-        class="w-32 h-32 rounded-full bg-gray-200 animate-pulse"
-      />
-
-      <img
-        src="https://ik.imagekit.io/wvyhkcp1wic/felix-guenthner/profile-img?ik-sdk-version=javascript-1.4.3&updatedAt=1643034256398"
-        alt="Felix Günthner"
-        @load="onImgLoad"
-        v-show="isLoaded"
-        style="width: 160px; height: 160px"
-        class="w-40 h-40 object-cover rounded-full shadow-lg border-4 border-white md:w-64 md:h-64 animate__animated animate__fadeIn animate__faster"
-      />
-    </div> -->
 </template>
 
 <script setup>
@@ -54,8 +24,6 @@ const isLoaded = ref(false);
 
 const onImgLoad = () => (isLoaded.value = true);
 </script>
-
-<!-- idea: set link tree icons revolve around profile image -->
 
 <style scoped>
 #profileImage {
@@ -98,8 +66,6 @@ const onImgLoad = () => (isLoaded.value = true);
 
   70% {
     border-radius: 50% 50% 53% 47% / 26% 22% 78% 74%;
-    /* box-shadow: 1vmin 1vmin 8vmin LightPink inset,
-      2vmin -1vmin 4vmin MediumPurple inset, -1vmin -1vmin 16vmin purple inset; */
   }
 
   80% {

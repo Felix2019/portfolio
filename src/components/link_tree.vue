@@ -41,10 +41,9 @@ export default {
           icon: "mdi-linkedin",
         },
         {
-          link: "https://felixguenthner.com/assets/cv_felix_guenthner.2a7e2cff.pdf",
+          link: "/cv_felix_guenthner.pdf",
           icon: "academicons:cv",
         },
-        // add tiktok?
       ],
     };
   },

@@ -1,48 +1,29 @@
 <template>
-  <div :class="[`w-${props.width} h-${props.height}`]" ref="canvas"></div>
+  <!-- size is set by the parent via class, e.g. class="w-32 h-32" -->
+  <div ref="container"></div>
 </template>
 
-<script>
-// :class="{ [`w-${percent}/12`]: show }"
+<script setup>
+import { ref, onMounted, onBeforeUnmount } from "vue";
+// light build: SVG renderer only, without expression support (much smaller bundle)
+import lottie from "lottie-web/build/player/lottie_light";
 
-import { ref, onMounted } from "vue";
-import lottie from "lottie-web";
-export default {
-  props: {
-    url: {
-      type: String,
-      required: true,
-    },
-    width: {
-      type: String,
-      required: true,
-    },
-    height: {
-      type: String,
-      required: true,
-    },
-  },
-  setup(props) {
-    // reference in dom tree
-    const canvas = ref(null);
+const props = defineProps({
+  url: { type: String, required: true },
+});
 
-    onMounted(() => {
-      initLottie();
-    });
+const container = ref(null);
+let animation = null;
 
-    const initLottie = () =>
-      lottie.loadAnimation({
-        container: canvas.value,
-        renderer: "svg",
-        loop: true,
-        autoplay: true,
-        path: props.url,
-      });
+onMounted(() => {
+  animation = lottie.loadAnimation({
+    container: container.value,
+    renderer: "svg",
+    loop: true,
+    autoplay: true,
+    path: props.url,
+  });
+});
 
-    return {
-      canvas,
-      props,
-    };
-  },
-};
+onBeforeUnmount(() => animation?.destroy());
 </script>

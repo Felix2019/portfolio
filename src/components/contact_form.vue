@@ -13,8 +13,7 @@
         </h2>
       </span>
       <Lottie
-        height="32"
-        width="32"
+        class="w-32 h-32"
         url="https://assets8.lottiefiles.com/packages/lf20_x62chJ.json"
       />
     </div>

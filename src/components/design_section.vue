@@ -13,8 +13,7 @@
         </h2>
       </span>
       <Lottie
-        height="32"
-        width="32"
+        class="w-32 h-32"
         url="https://assets8.lottiefiles.com/packages/lf20_e7lc9gxj.json"
       />
     </div>
@@ -45,47 +44,8 @@
             ]"
           />
         </router-link>
-
-        <!-- <router-link
-          :to="{
-            name: 'Design',
-            params: { project: item.storageRef },
-          }"
-          class="flex items-center justify-center px-3 py-2 leading-none rounded-xl bg-stone-800"
-        >
-          <h2 class="text-xs font-medium uppercase text-white">
-            {{ item.title }}
-          </h2>
-        </router-link> -->
       </div>
-
-      <!-- <div class="row-start-3 row-span-6 bg-red-300">01</div>
-      <div class="row-start-1 row-span-4 bg-red-300">02</div>
-      <div class="row-start-2 row-span-6 bg-red-300">03</div>
-      <div class="row-start-7 row-span-4 bg-red-300">04</div>
-      <div class="row-span-3 bg-red-300">05</div>
-      <div class="row-span-2 bg-red-300">06</div> -->
     </div>
-
-    <!--  horizontal scroll view -->
-    <!-- <div class="flex overflow-x-scroll">
-      <div class="flex flex-nowrap mx-8 space-x-12 py-2 md:space-x-20">
-        <div v-for="(item, index) in designs" :key="index" class="w-64 space-y-6 md:w-60 bg-red-300">
-          <img :src="item.thumbnail" alt="design-thumbnail" class="h-72 object-contain rounded-xl shadow" />
-
-          <router-link :to="{
-            name: 'Design',
-            params: { project: item.title },
-          }" class="flex items-center justify-center px-3 py-2 space-x-2 leading-none rounded-xl bg-stone-800">
-            <h2 class="text-xs font-medium uppercase text-white">
-              {{ item.title }}
-            </h2>
-
-            <Icon icon="mdi:arrow-right-thin" width="26" height="26" color="white" />
-          </router-link>
-        </div>
-      </div>
-    </div> -->
   </div>
 </template>
 
@@ -97,7 +57,6 @@ const designs = [
     id: 1,
     title: "Interview",
     storageRef: "interview",
-    // thumbnail: new URL(assetPath + "/interview/feed.png", import.meta.url),
     thumbnail:
       "https://firebasestorage.googleapis.com/v0/b/portfolio-website-c1b78.appspot.com/o/interview%2Ffeed.png?alt=media&token=6a5e7c79-7729-44c1-907d-19e13adb66c0",
     style: "row-start-3 row-span-2",

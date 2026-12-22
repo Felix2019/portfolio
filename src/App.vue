@@ -4,14 +4,15 @@
   </div>
 </template>
 
-<script>
-import { analytics } from "./firebase_config";
+<script setup>
+import "./firebase_config";
 </script>
 
 <style>
 @font-face {
   font-family: "Readex Pro";
-  src: url("./assets/fonts/ReadexPro-Regular.ttf");
+  src: url("./assets/fonts/ReadexPro-Regular.woff2") format("woff2");
+  font-display: swap;
 }
 
 #app {

@@ -20,8 +20,10 @@ const router = useRouter();
 onMounted(async () => {
   const { code, state } = route.query;
 
-  await spotifyController.getAccessToken(code, state);
-
-  router.push("/");
+  try {
+    await spotifyController.getAccessToken(code, state);
+  } finally {
+    router.push("/");
+  }
 });
 </script>

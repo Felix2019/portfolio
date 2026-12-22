@@ -15,19 +15,19 @@
         <LinkTree />
       </section>
 
-      <section ref="projects" class="px-8">
+      <section id="projects" class="px-8 scroll-mt-14">
         <Projects />
       </section>
 
-      <section ref="design">
+      <section id="design" class="scroll-mt-14">
         <DesignSection />
       </section>
 
-      <section ref="stats" class="px-8">
+      <section id="stats" class="px-8 scroll-mt-14">
         <TopTrack />
       </section>
 
-      <section ref="contact" class="h-screen px-8">
+      <section id="contact" class="h-screen px-8 scroll-mt-14">
         <ContactForm />
       </section>
     </div>
@@ -37,7 +37,6 @@
 </template>
 
 <script setup>
-import { ref, provide } from "vue";
 import ProfileImage from "../components/profile_image.vue";
 import ProfileInfo from "../components/profile_info.vue";
 import LinkTree from "../components/link_tree.vue";
@@ -51,15 +50,4 @@ import DesignSection from "../components/design_section.vue";
 import { useMainStore } from "../stores/main";
 
 const store = useMainStore();
-
-const design = ref();
-const projects = ref();
-const contact = ref();
-const stats = ref();
-
-// provide reactive values globally
-provide("design", design);
-provide("projects", projects);
-provide("stats", stats);
-provide("contact", contact);
 </script>

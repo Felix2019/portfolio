@@ -18,7 +18,7 @@
     <p v-if="error">{{ error }}</p>
 
     <div
-      v-if="images"
+      v-if="images.length"
       class="flex flex-1 overflow-x-scroll items-center justify-center"
     >
       <div class="flex flex-nowrap mx-8 space-x-10 md:space-x-20">
@@ -38,8 +38,8 @@
 import { Icon } from "@iconify/vue";
 import { onMounted, ref } from "vue";
 import { useRoute } from "vue-router";
-import { storage } from "../firebase_config";
-import { getDownloadURL, ref as storageRef, listAll } from "@firebase/storage";
+import { app } from "../firebase_config";
+import { getStorage, getDownloadURL, ref as storageRef, listAll } from "firebase/storage";
 import Loader from "../components/loader.vue";
 
 const images = ref([]);
@@ -49,32 +49,19 @@ const error = ref(null);
 const route = useRoute();
 const selectedProject = route.params.project;
 
-const folderRef = storageRef(storage, selectedProject.toLowerCase());
+const storage = getStorage(app);
 
-const getFolder = async () => {
-  return await listAll(folderRef);
-};
-
-const downloadFiles = async () => {
+onMounted(async () => {
   try {
-    let folder = await getFolder();
-
-    folder.items.map((item) => {
-      const fileRef = storageRef(storage, item.fullPath);
-
-      getDownloadURL(fileRef).then((url) => {
-        images.value.push(url);
-      });
-    });
+    const folder = await listAll(
+      storageRef(storage, selectedProject.toLowerCase())
+    );
+    // keep the folder order and only show images once all URLs are resolved
+    images.value = await Promise.all(folder.items.map(getDownloadURL));
   } catch (e) {
-    console.log(e);
-    error.value = e;
+    error.value = e.message ?? e;
   } finally {
     isLoading.value = false;
   }
-};
-
-onMounted(async () => {
-  await downloadFiles();
 });
 </script>
