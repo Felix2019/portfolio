@@ -1,6 +1,6 @@
 <template>
   <div
-    class="w-full whitespace-nowrap flex bg-white px-6 py-4 space-x-10 shadow-sm rounded-xl overflow-x-scroll md:justify-center lg:bg-transparent lg:shadow-none lg:space-x-14"
+    class="w-full flex justify-between bg-white px-6 py-4 shadow-sm rounded-xl md:justify-center md:space-x-10 lg:bg-transparent lg:shadow-none lg:space-x-14"
   >
     <a
       v-for="item in links"
