@@ -1,6 +1,6 @@
 <template>
   <div class="space-y-14">
-    <div>
+    <div v-reveal:left>
       <h1
         class="mb-1 text-4xl font-extrabold leading-none text-gray-900 lg:text-5xl xl:text-6xl sm:mb-3"
       >
@@ -17,6 +17,7 @@
         <div
           v-for="(project, index) in projects"
           :key="index"
+          v-reveal="(index % 3) * 120"
           class="flex flex-col items-start col-span-12 overflow-hidden shadow-sm rounded-xl hover:scale-105 transition duration-300 ease-out md:col-span-6 lg:col-span-4"
         >
           <a

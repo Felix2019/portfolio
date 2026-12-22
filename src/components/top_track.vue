@@ -1,7 +1,7 @@
 <template>
   <div class="space-y-8">
     <!-- header -->
-    <div class="space-y-5">
+    <div v-reveal:left class="space-y-5">
       <span class="flex flex-row items-center space-x-6">
         <img
           class="h-12 w-12"
@@ -23,6 +23,7 @@
       v-else
       v-for="(song, index) in topTracks"
       :key="song.url"
+      v-reveal="index * 120"
       class="w-full flex flex-col items-start p-6 space-y-6 bg-stone-800 rounded-md"
     >
       <p class="text-white text-3xl">{{ index + 1 }}.</p>

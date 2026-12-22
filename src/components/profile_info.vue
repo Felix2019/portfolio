@@ -2,19 +2,21 @@
   <div class="flex flex-col items-center space-y-6 md:space-y-8">
     <p class="greeting text-lg text-gray-500 md:text-xl">Hi, I'm</p>
 
-    <!-- name: letters contract into place, gradient flows through them -->
-    <h1 class="name text-center text-5xl font-bold leading-tight sm:text-6xl md:text-7xl lg:text-8xl">
+    <!-- name: letters contract into place -->
+    <h1 class="name text-center text-4xl font-bold leading-tight text-gray-900 md:text-5xl">
       Felix Günthner
     </h1>
 
-    <!-- role: typed like a terminal command -->
+    <!-- roles: typed, deleted and typed again in a loop -->
     <p
       class="terminal flex items-center whitespace-nowrap px-4 py-3 font-mono text-sm text-white sm:px-5 sm:text-base bg-stone-800 rounded-xl shadow-lg md:text-xl"
     >
-      <span class="sr-only">{{ role }}</span>
-      <span class="mr-3 text-orange-400" aria-hidden="true">~ $</span>
-      <span aria-hidden="true">{{ typedRole }}</span>
-      <span class="cursor ml-0.5 inline-block w-[0.6em] h-[1.2em] bg-orange-400" aria-hidden="true" />
+      <span class="sr-only">{{ roles.join(" and ") }}</span>
+      <!-- fixed width (monospace) so the card doesn't resize while typing -->
+      <span aria-hidden="true" class="inline-block" :style="{ minWidth: `${longest}ch` }"
+        >{{ typedRole }}<span
+          class="cursor ml-0.5 inline-block w-[0.6em] h-[1.2em] align-text-bottom bg-orange-400"
+      /></span>
     </p>
   </div>
 </template>
@@ -22,39 +24,68 @@
 <script setup>
 import { onBeforeUnmount, onMounted, ref } from "vue";
 
-const role = "Full Stack Engineer";
+const roles = ["Full Stack Engineer", "Video Producer"];
+// +1 for the cursor
+const longest = Math.max(...roles.map((role) => role.length)) + 1;
+
+const TYPE_DELAY = () => 55 + Math.random() * 60; // slightly irregular, like real typing
+const DELETE_DELAY = 35;
+const HOLD_TYPED = 2200; // how long a finished role stays visible
+const HOLD_EMPTY = 400;
 
 const typedRole = ref("");
 let timer = null;
 
 onMounted(() => {
+  // without motion: just swap the roles
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    typedRole.value = role;
+    let index = 0;
+    typedRole.value = roles[0];
+    timer = setInterval(() => {
+      index = (index + 1) % roles.length;
+      typedRole.value = roles[index];
+    }, 3500);
     return;
   }
-  // start typing once the name has appeared, with a slightly irregular rhythm
-  let i = 0;
-  const type = () => {
-    typedRole.value = role.slice(0, ++i);
-    if (i < role.length) timer = setTimeout(type, 55 + Math.random() * 60);
+
+  let index = 0;
+  let deleting = false;
+
+  const step = () => {
+    const role = roles[index];
+    if (!deleting) {
+      typedRole.value = role.slice(0, typedRole.value.length + 1);
+      if (typedRole.value === role) {
+        deleting = true;
+        timer = setTimeout(step, HOLD_TYPED);
+      } else {
+        timer = setTimeout(step, TYPE_DELAY());
+      }
+    } else {
+      typedRole.value = typedRole.value.slice(0, -1);
+      if (typedRole.value === "") {
+        deleting = false;
+        index = (index + 1) % roles.length;
+        timer = setTimeout(step, HOLD_EMPTY);
+      } else {
+        timer = setTimeout(step, DELETE_DELAY);
+      }
+    }
   };
-  timer = setTimeout(type, 1000);
+
+  // start once the name has appeared
+  timer = setTimeout(step, 1000);
 });
 
-onBeforeUnmount(() => clearTimeout(timer));
+onBeforeUnmount(() => {
+  clearTimeout(timer);
+  clearInterval(timer);
+});
 </script>
 
 <style scoped>
-/* same colors as the blobs around the profile image */
 .name {
-  background: linear-gradient(90deg, #f97316, #f43f5e, #fbbf24, #f97316);
-  background-size: 300% 100%;
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  animation:
-    tracking-in 1s cubic-bezier(0.22, 1, 0.36, 1) both,
-    flow 8s linear infinite;
+  animation: tracking-in 1s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .greeting {
@@ -82,12 +113,6 @@ onBeforeUnmount(() => clearTimeout(timer));
     letter-spacing: normal;
     opacity: 1;
     filter: blur(0);
-  }
-}
-
-@keyframes flow {
-  to {
-    background-position: 300% 0;
   }
 }
 

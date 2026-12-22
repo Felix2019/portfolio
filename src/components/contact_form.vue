@@ -1,7 +1,7 @@
 <template>
   <div class="h-full flex flex-col items-start justify-center space-y-10">
     <!-- header -->
-    <div class="w-full flex justify-between items-center">
+    <div v-reveal:left class="w-full flex justify-between items-center">
       <span>
         <h1
           class="mb-1 text-4xl font-extrabold leading-none text-gray-900 lg:text-5xl xl:text-6xl sm:mb-3"
@@ -20,6 +20,7 @@
 
     <!-- contact button -->
     <a
+      v-reveal="150"
       class="w-full flex justify-center items-center space-x-2.5 px-5 py-3 bg-blue-600 hover:bg-blue-800 rounded-lg md:w-1/3"
       href="mailto:felix.guenthner.dev@gmail.com?subject=Let's work together"
     >
