@@ -20,7 +20,7 @@
       <h2 class="font-bold text-lg">Kontakt</h2>
       <p>
         Telefon: +491739738268<br />
-        E-Mail: turtlelab.developer@gmail.com
+        E-Mail: felix.guenthner.dev@gmail.com
       </p>
 
       <h2 class="font-bold text-lg">

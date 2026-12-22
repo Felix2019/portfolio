@@ -70,8 +70,8 @@
       </p>
       E-Mail-Adresse:
       <p>
-        <a href="mailto:turtlelab.developer@gmail.com"
-          >turtlelab.developer@gmail.com</a
+        <a href="mailto:felix.guenthner.dev@gmail.com"
+          >felix.guenthner.dev@gmail.com</a
         >
       </p>
       Impressum:
@@ -82,8 +82,8 @@
       </p>
       <h2 id="m11">Kontakt Datenschutzbeauftragter</h2>
       <p>
-        <a href="mailto:turtlelab.developer@gmail.com"
-          >turtlelab.developer@gmail.com</a
+        <a href="mailto:felix.guenthner.dev@gmail.com"
+          >felix.guenthner.dev@gmail.com</a
         >
       </p>
       <h2 id="mOverview">Übersicht der Verarbeitungen</h2>
