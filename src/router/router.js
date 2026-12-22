@@ -21,11 +21,6 @@ const routes = [
     name: "Imprint",
     component: () => import("../pages/imprint_page.vue"),
   },
-  {
-    path: "/callback",
-    name: "Callback",
-    component: () => import("../pages/callback_page.vue"),
-  },
 ];
 
 const router = createRouter({
