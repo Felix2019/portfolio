@@ -59,7 +59,7 @@
 </template>
 
 <script setup>
-// Same order as LinkedIn: current positions first. Leave `end` empty for current ones.
+// Newest first. Leave `end` empty for the current position.
 const experience = [
   {
     role: "Junior Frontend Engineer",
@@ -68,17 +68,15 @@ const experience = [
     start: "Aug 2025",
     end: null,
     description: "Frontend development for the online marketplace kaufland.de.",
-    tags: ["Vue", "TypeScript"],
-  },
-  {
-    role: "Founder",
-    company: "Turtlelab",
-    location: "Cologne · On-site",
-    start: "Mar 2021",
-    end: null,
-    description:
-      "My own studio. Among other things I built flutter_web_xr, a Flutter plugin for augmented reality experiences in Flutter web apps.",
-    tags: ["Flutter", "Figma"],
+    tags: [
+      "Vue.js",
+      "TypeScript",
+      "Datadog",
+      "A/B Test",
+      "Node.js",
+      "Nest.js",
+      "GitLab",
+    ],
   },
   {
     role: "Junior Software Engineer",
@@ -87,7 +85,14 @@ const experience = [
     start: "Dec 2023",
     end: "May 2025",
     description: "Worked on helmut.cloud.",
-    tags: ["TypeScript", "Nuxt"],
+    tags: [
+      "TypeScript",
+      "Nuxt.js",
+      "Tailwind CSS",
+      "Vite",
+      "Vue.js",
+      "UX-Design",
+    ],
   },
 ];
 </script>
